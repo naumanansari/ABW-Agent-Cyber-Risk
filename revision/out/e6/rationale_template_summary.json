@@ -1,0 +1,19 @@
+{
+ "provider": "template",
+ "model": null,
+ "n": 250,
+ "faithful_rate": 1.0,
+ "score_correct": 1.0,
+ "driver_named": 1.0,
+ "driver_contradiction": 0.0,
+ "decision_correct": 1.0,
+ "uncertainty_disclosed": 1.0,
+ "any_unsupported_number": 0.0,
+ "personnel_judgement": 0.0,
+ "counterfactual_consistency": 1.0,
+ "n_pairs": 40,
+ "mean_words": 25.448,
+ "latency_ms_median": 0.0031150000268098665,
+ "mean_in_tokens": 0.0,
+ "mean_out_tokens": 0.0
+}

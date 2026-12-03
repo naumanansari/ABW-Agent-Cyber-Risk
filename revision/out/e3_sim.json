@@ -1,0 +1,111 @@
+{
+ "models": {
+  "EBM": {
+   "('auc', 'mean')": 0.8738,
+   "('auc', 'std')": 0.0101,
+   "('band', 'mean')": 0.6062,
+   "('band', 'std')": 0.0248,
+   "('brier', 'mean')": 0.1324,
+   "('brier', 'std')": 0.0056
+  },
+  "GBM default": {
+   "('auc', 'mean')": 0.8483,
+   "('auc', 'std')": 0.0119,
+   "('band', 'mean')": 0.5606,
+   "('band', 'std')": 0.0239,
+   "('brier', 'mean')": 0.154,
+   "('brier', 'std')": 0.0072
+  },
+  "GBM tuned": {
+   "('auc', 'mean')": 0.8704,
+   "('auc', 'std')": 0.0104,
+   "('band', 'mean')": 0.5853,
+   "('band', 'std')": 0.0284,
+   "('brier', 'mean')": 0.1345,
+   "('brier', 'std')": 0.0055
+  },
+  "Logistic raw": {
+   "('auc', 'mean')": 0.8756,
+   "('auc', 'std')": 0.0107,
+   "('band', 'mean')": 0.6117,
+   "('band', 'std')": 0.0237,
+   "('brier', 'mean')": 0.131,
+   "('brier', 'std')": 0.0061
+  },
+  "M1 severity": {
+   "('auc', 'mean')": 0.866,
+   "('auc', 'std')": 0.0107,
+   "('band', 'mean')": 0.5461,
+   "('band', 'std')": 0.0343,
+   "('brier', 'mean')": 0.1371,
+   "('brier', 'std')": 0.0055
+  },
+  "M4 ABW": {
+   "('auc', 'mean')": 0.8769,
+   "('auc', 'std')": 0.0104,
+   "('band', 'mean')": 0.6185,
+   "('band', 'std')": 0.0285,
+   "('brier', 'mean')": 0.1306,
+   "('brier', 'std')": 0.0058
+  },
+  "Spline GAM": {
+   "('auc', 'mean')": 0.8756,
+   "('auc', 'std')": 0.0107,
+   "('band', 'mean')": 0.6116,
+   "('band', 'std')": 0.0235,
+   "('brier', 'mean')": 0.1311,
+   "('brier', 'std')": 0.0061
+  }
+ },
+ "learning_curve": [
+  {
+   "n": 25,
+   "abw": 0.8769,
+   "logistic_raw": 0.8056,
+   "gbm_tuned_params": 0.5536,
+   "ebm": NaN
+  },
+  {
+   "n": 50,
+   "abw": 0.8769,
+   "logistic_raw": 0.8449,
+   "gbm_tuned_params": 0.627,
+   "ebm": 0.8192
+  },
+  {
+   "n": 100,
+   "abw": 0.8769,
+   "logistic_raw": 0.8612,
+   "gbm_tuned_params": 0.7169,
+   "ebm": 0.8477
+  },
+  {
+   "n": 200,
+   "abw": 0.8769,
+   "logistic_raw": 0.8684,
+   "gbm_tuned_params": 0.8365,
+   "ebm": 0.8611
+  },
+  {
+   "n": 400,
+   "abw": 0.8769,
+   "logistic_raw": 0.8717,
+   "gbm_tuned_params": 0.8615,
+   "ebm": 0.8684
+  },
+  {
+   "n": 800,
+   "abw": 0.8769,
+   "logistic_raw": 0.8745,
+   "gbm_tuned_params": 0.8682,
+   "ebm": 0.8727
+  },
+  {
+   "n": 1500,
+   "abw": 0.8769,
+   "logistic_raw": 0.8756,
+   "gbm_tuned_params": 0.8704,
+   "ebm": 0.8738
+  }
+ ]
+}

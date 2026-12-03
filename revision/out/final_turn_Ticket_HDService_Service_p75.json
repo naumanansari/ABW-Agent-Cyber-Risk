@@ -1,0 +1,93 @@
+{
+ "types": [
+  "Ticket",
+  "HD Service",
+  "Service"
+ ],
+ "pct": 0.75,
+ "n_turns": 54244,
+ "n_analysis": 50471,
+ "n_assignees": 220,
+ "late_rate": 0.20435497612490341,
+ "test_start": "2021-02-18 14:44:07.662000",
+ "n_test": 20189,
+ "fitted_behavior_share": 0.803223651877535,
+ "heldout": {
+  "priority only": {
+   "auc": 0.425,
+   "band_auc": 0.5
+  },
+  "L alone (past lateness)": {
+   "auc": 0.792,
+   "band_auc": 0.789
+  },
+  "B": {
+   "auc": 0.792,
+   "band_auc": 0.789
+  },
+  "W": {
+   "auc": 0.48,
+   "band_auc": 0.477
+  },
+  "ABW Eq.1 fixed": {
+   "auc": 0.51,
+   "band_auc": 0.727
+  },
+  "ABW additive fixed": {
+   "auc": 0.732,
+   "band_auc": 0.727
+  },
+  "Logistic (sev,B,W) fitted": {
+   "auc": 0.779,
+   "band_auc": 0.779
+  },
+  "Logistic raw components": {
+   "auc": 0.801,
+   "band_auc": 0.801
+  },
+  "Spline GAM (raw)": {
+   "auc": 0.801,
+   "band_auc": 0.802
+  },
+  "GBM tuned (raw)": {
+   "auc": 0.808,
+   "band_auc": 0.807
+  }
+ },
+ "corr_L_late_persistence_note": "L is the past late share of the same assignee; the outcome is the same definition on the current turn",
+ "manager": {
+  "excluded": {
+   "n": 265,
+   "n_assignees": 49,
+   "low_rate": 0.04905660377358491,
+   "auc_B_low": 0.832,
+   "spearman_B": [
+    -0.522,
+    6.429502488179014e-20
+   ],
+   "auc_L_low": 0.807,
+   "spearman_L": [
+    -0.506,
+    1.3495026320330706e-18
+   ]
+  },
+  "kept": {
+   "n": 321,
+   "n_assignees": 56,
+   "low_rate": 0.21495327102803738,
+   "auc_B_low": 0.568,
+   "spearman_B": [
+    -0.268,
+    1.1329582324219985e-06
+   ],
+   "auc_L_low": 0.549,
+   "spearman_L": [
+    -0.236,
+    1.883774467263683e-05
+   ]
+  }
+ },
+ "manager_rows_rated": 747,
+ "manager_rows_matched": 321,
+ "final_noC": true
+}

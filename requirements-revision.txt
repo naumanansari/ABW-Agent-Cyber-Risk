@@ -1,0 +1,17 @@
+# Revision analyses (revision/), Sections VIII-L, VIII-N, VIII-O, IX and X.
+# Run with Python 3.13. These are the exact versions used for the reported results.
+numpy==2.5.5
+pandas==3.1.1
+scikit-learn==1.9.1
+scipy==1.16.3
+matplotlib==3.11.2
+statsmodels==0.15.0
+interpret==0.7.8
+pygam==0.12.0
+langgraph==1.2.24
+requests==2.34.2
+openpyxl==3.1.5
+# Optional, only for the language-model rationale study (Section X-C):
+# openai==3.60.0
+# google-genai==3.6.1
+# anthropic==2.14.0

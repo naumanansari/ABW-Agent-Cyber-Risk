@@ -1,6 +1,11 @@
-python==3.12.3
-numpy==2.4.4
-pandas==3.0.2
-scikit-learn==1.8.0
-scipy==1.17.1
-matplotlib==3.10.8
+# The two parts of this package were run in separate environments and must be
+# installed separately (their pinned SciPy versions differ):
+#
+#   Original simulation (code/):     pip install -r requirements-sim.txt       (Python 3.12)
+#   Revision analyses (revision/):   pip install -r requirements-revision.txt  (Python 3.13)
+#
+# Use one virtual environment per part, for example:
+#   python -m venv .venv-sim && .venv-sim\Scripts\activate && pip install -r requirements-sim.txt
+#
+# Installing this file alone installs the revision environment only.
+-r requirements-revision.txt

@@ -1,0 +1,20 @@
+{
+ "provider": "gemini",
+ "model": "gemini-3.1-flash-lite",
+ "n": 250,
+ "faithful_rate": 0.248,
+ "score_correct": 0.256,
+ "driver_named": 0.964,
+ "driver_contradiction": 0.0,
+ "decision_correct": 1.0,
+ "uncertainty_disclosed": 1.0,
+ "any_unsupported_number": 0.0,
+ "personnel_judgement": 0.0,
+ "empty_text": 0.0,
+ "counterfactual_consistency": 1.0,
+ "n_pairs": 40,
+ "mean_words": 30.752,
+ "latency_ms_median": 1400.0909999012947,
+ "mean_in_tokens": 199.836,
+ "mean_out_tokens": 42.584
+}

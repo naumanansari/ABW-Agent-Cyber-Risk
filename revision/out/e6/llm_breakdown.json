@@ -1,0 +1,12 @@
+{
+ "file": "out/e6/rationale_gemini_gemini-3.1-flash-lite.jsonl",
+ "n": 250,
+ "pass_all": 0.248,
+ "no_correct_R": 0.744,
+ "no_or_wrong_contributor": 0.036,
+ "severity_as_risk_score": 0.044,
+ "severity_as_risk_level": 0.016,
+ "unsupported_number": 0.0,
+ "wrong_decision": 0.0,
+ "personal_judgement": 0.0
+}
