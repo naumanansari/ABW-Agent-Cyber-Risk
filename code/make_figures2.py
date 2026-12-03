@@ -58,8 +58,8 @@ for i in range(4):
         plt.text(j, i, f'{row[i,j]*100:.0f}%\n({int(cm[i,j])})', ha='center', va='center',
                  fontsize=7.5, color='white' if row[i, j] > .55 else '#222')
 plt.xticks(range(4), lab, fontsize=7.5); plt.yticks(range(4), lab, fontsize=7.5)
-plt.xlabel('Driver identified by the agent'); plt.ylabel('True dominant driver')
-plt.title('Driver attribution (seed 42; row-normalised)', fontsize=9)
+plt.xlabel('Contributor identified by the agent'); plt.ylabel('True dominant contributor')
+plt.title('Attribution of the dominant contributor (seed 42; row-normalised)', fontsize=9)
 plt.colorbar(fraction=.046).set_label('Row share', fontsize=8)
 plt.grid(False); save('fig4_attribution.png')
 

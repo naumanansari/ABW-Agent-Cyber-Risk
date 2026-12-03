@@ -3,7 +3,7 @@
 Usage (from the code/ folder):  python reproduce_all.py
 
 Each step reads files written by the previous one, so the scripts must run in
-this order. This regenerates every file in ../data and Figs. 3-9 in ../figures.
+this order. This regenerates every file in ../data and Figs. 3-7 in ../figures.
 """
 import os, subprocess, sys
 
@@ -18,4 +18,4 @@ for i, s in enumerate(STEPS, 1):
                        stdout=subprocess.DEVNULL)
     if r.returncode != 0:
         sys.exit(f'Stopped: {s} failed (exit code {r.returncode}).')
-print('Done. All data files and Figs. 3-9 regenerated.')
+print('Done. All data files and Figs. 3-7 regenerated.')
